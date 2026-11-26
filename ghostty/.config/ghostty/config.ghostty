@@ -1,0 +1,63 @@
+# ==========================================
+# DEBIAN CRIMSON - Ghostty / KDE Plasma
+# (migrado desde kitty.conf)
+# ==========================================
+
+# Tipografia
+font-family = JetBrains Mono
+font-size = 12.5
+cursor-style = block
+cursor-style-blink = false
+
+# Paleta principal
+foreground = #F2E9EC
+background = #141116
+selection-foreground = #FFFFFF
+selection-background = #A8071A
+cursor-color = #FF334B
+cursor-text = #141116
+
+# Colores ANSI
+palette = 0=#211B22
+palette = 1=#D71935
+palette = 2=#65B88A
+palette = 3=#E5B567
+palette = 4=#7799E8
+palette = 5=#C58BEA
+palette = 6=#65C9CF
+palette = 7=#E6DDE2
+palette = 8=#756873
+palette = 9=#FF334B
+palette = 10=#8CDBAA
+palette = 11=#FFD080
+palette = 12=#9DB6FF
+palette = 13=#D7A7FF
+palette = 14=#8DE6E8
+palette = 15=#FFFFFF
+
+# Ventana
+window-width = 110
+window-height = 32
+window-padding-x = 12
+window-padding-y = 12
+window-decoration = true
+window-save-state = default
+confirm-close-surface = false
+
+# Transparencia sutil
+background-opacity = 0.94
+background-blur = 16
+
+# Comportamiento
+bell-features = attention,title
+scrollback-limit = 10000000
+mouse-scroll-multiplier = discrete:3
+
+# Atajos utiles
+keybind = ctrl+shift+t=new_tab
+keybind = ctrl+shift+w=close_tab
+keybind = ctrl+shift+enter=new_window
+keybind = ctrl+shift+r=reload_config
+
+# SSH: instala terminfo de ghostty en servidores remotos
+shell-integration-features = ssh-env,ssh-terminfo
