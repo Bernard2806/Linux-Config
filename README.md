@@ -69,9 +69,22 @@ La estructura también es compatible con GNU Stow: `stow ghostty fastfetch`.
 - **SSH**: `shell-integration-features = ssh-env,ssh-terminfo` instala el terminfo de Ghostty en los servidores remotos
   para que los colores y las teclas anden bien por SSH.
 
+## Neovim (no está en este repo)
+
+Uso la config de Neovim de Fazt: [fazt/dotfiles → nvim](https://github.com/fazt/dotfiles/tree/main/nvim).
+No la copio acá porque ese repo no tiene licencia. Para instalar solo la parte de Neovim:
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/fazt/dotfiles.git ~/fazt-dotfiles
+git -C ~/fazt-dotfiles sparse-checkout set nvim
+ln -sfn ~/fazt-dotfiles/nvim ~/.config/nvim    # si ya hay un ~/.config/nvim real, movelo antes
+nvim                                           # lazy.nvim instala los plugins solo
+```
+
+- [ ] `image.nvim` necesita ImageMagick (`sudo apt install imagemagick`) y, como el logo de fastfetch, solo muestra imágenes en Ghostty o kitty.
+
 ## Ideas pendientes
 
 - [ ] Ajustes distintos en cada máquina: agregar `config-file = ?local.ghostty` al final de `config.ghostty`
       y poner en `~/.config/ghostty/local.ghostty` lo propio de cada PC (fuente, tamaño de ventana, etc.).
       El `?` hace que Ghostty no falle si ese archivo no existe. `local.ghostty` no se sube al repo.
-- [ ] Agregar la config de Neovim como paquete `nvim`.
