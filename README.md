@@ -71,7 +71,7 @@ La estructura también es compatible con GNU Stow: `stow ghostty fastfetch`.
 
 ## Neovim (no está en este repo)
 
-Uso la config de Neovim de Fazt: [fazt/dotfiles → nvim](https://github.com/fazt/dotfiles/tree/main/nvim).
+Uso la config de Neovim de Fazt: [fazt/dotfiles → nvim](https://github.com/fazt/dotfiles/tree/master/nvim).
 No la copio acá porque ese repo no tiene licencia. Para instalar solo la parte de Neovim:
 
 ```bash
